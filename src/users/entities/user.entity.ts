@@ -1,5 +1,6 @@
 // src/users/entities/user.entity.ts
-import { ProductEntity } from '../../products/entities/products.entity';
+import { ProductEntity } from '../../products/entities/products.entity'
+//../../products/entities/product.entity'
 import { Entity, PrimaryGeneratedColumn, Column, OneToMany } from 'typeorm';
 import { Role } from '../../common/enums/role.enum';
 
@@ -23,4 +24,4 @@ export class UserEntity {
 
   @OneToMany(() => ProductEntity, (product) => product.user)
   products: ProductEntity[];
-}"ts-node -r tsconfig-paths/register ./node_modules/typeorm/cli.js --dataSource typeorm.config.ts"
+}
